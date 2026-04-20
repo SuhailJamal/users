@@ -1,0 +1,21 @@
+.user-inputs-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-inputs-container h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.empty-users {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.inputs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
